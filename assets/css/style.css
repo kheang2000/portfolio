@@ -11,3 +11,9 @@
 .photo-tag{position:absolute;z-index:2;padding:6px 9px;border:1px solid rgba(77,240,192,.55);background:#050816;color:var(--accent);font-size:9px;font-weight:800;letter-spacing:.12em}
 .photo-tag-top{top:8%;right:2%}.photo-tag-bottom{bottom:10%;left:2%}
 @media(max-width:900px){.hero-visual{max-width:280px;margin-top:30px}}
+.hero-socials{grid-template-columns:repeat(4,1fr)}.social-icon svg,.method-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.social-icon svg path:nth-child(1),.method-icon svg path:nth-child(1){vector-effect:non-scaling-stroke}
+@media(max-width:900px){.hero-socials{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.hero-socials{grid-template-columns:1fr}}
+.hero-socials{grid-template-columns:repeat(5,1fr)}
+@media(max-width:900px){.hero-socials{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.hero-socials{grid-template-columns:1fr}}
